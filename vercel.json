@@ -1,0 +1,44 @@
+{
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*).html",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/about", "destination": "/pages/about.html", "permanent": false },
+    { "source": "/contact", "destination": "/pages/contact.html", "permanent": false },
+    { "source": "/services", "destination": "/pages/services.html", "permanent": false },
+    { "source": "/iqpulse", "destination": "/pages/iqpulse.html", "permanent": false },
+    { "source": "/insights", "destination": "/pages/insights.html", "permanent": false },
+    { "source": "/careers", "destination": "/pages/careers.html", "permanent": false },
+    { "source": "/privacy", "destination": "/pages/privacy.html", "permanent": false },
+    { "source": "/app", "destination": "/platform/index.html", "permanent": false },
+    { "source": "/login", "destination": "/platform/index.html", "permanent": false }
+  ]
+}

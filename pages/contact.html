@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — HermeticaIQ</title>
+  <meta name="description" content="Get in touch with HermeticaIQ to discuss research commissions, landscape study subscriptions, or partnership opportunities.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+  <nav class="nav scrolled" id="nav">
+    <a href="/" class="nav-logo"><div class="nav-logo-icon"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20 4L36 14V30L20 40L4 30V14L20 4Z" fill="none" stroke="#c8a24e" stroke-width="1.5"/><path d="M20 10L30 16V28L20 34L10 28V16L20 10Z" fill="rgba(200,162,78,0.15)" stroke="#c8a24e" stroke-width="1"/><path d="M20 16L26 20V28L20 32L14 28V20L20 16Z" fill="rgba(200,162,78,0.3)" stroke="#c8a24e" stroke-width="0.5"/></svg></div><div class="nav-logo-text">Hermetica<span>IQ</span></div></a>
+    <ul class="nav-links"><li><a href="/pages/about.html">About</a></li><li><a href="/#panels">Panels</a></li><li><a href="/pages/services.html">Services</a></li><li><a href="/pages/iqpulse.html">IQPulse</a></li><li><a href="/pages/insights.html">Insights</a></li><li><a href="/platform/" style="display:inline-flex;align-items:center;gap:0.35rem;"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#0891b2);"></span>IQPulse Login</a></li><li><a href="/pages/contact.html" class="nav-cta">Get in Touch</a></li></ul>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <header class="page-header">
+    <div class="page-header-inner">
+      <div class="page-breadcrumb"><a href="/">Home</a><span>/</span><span class="current">Contact</span></div>
+      <div class="section-tag"><span class="section-tag-line"></span>Get in Touch</div>
+      <h1>Start a <em>conversation</em></h1>
+      <p>Whether you need a bespoke research programme, a landscape study subscription, or want to explore a strategic partnership — our team is ready to help.</p>
+    </div>
+  </header>
+
+  <section class="content-section">
+    <div class="contact-grid">
+      <div>
+        <h2 class="section-title" style="font-size: 1.8rem;">Send us a message</h2>
+        <p class="section-subtitle" style="margin-bottom: 2rem;">Fill out the form below and a member of our team will respond within one business day.</p>
+
+        <form id="contactForm" onsubmit="return handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="firstName">First Name *</label>
+              <input type="text" id="firstName" class="form-input" placeholder="Your first name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lastName">Last Name *</label>
+              <input type="text" id="lastName" class="form-input" placeholder="Your last name" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="email">Work Email *</label>
+              <input type="email" id="email" class="form-input" placeholder="you@company.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone</label>
+              <input type="tel" id="phone" class="form-input" placeholder="+44 20 1234 5678">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="company">Company *</label>
+              <input type="text" id="company" class="form-input" placeholder="Your organisation" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="role">Job Title</label>
+              <input type="text" id="role" class="form-input" placeholder="Your role">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="interest">I'm interested in...</label>
+            <select id="interest" class="form-select">
+              <option value="">Select an option</option>
+              <option value="custom">Custom Research Commission</option>
+              <option value="landscape">Landscape Study Subscription</option>
+              <option value="iqpulse">IQPulse Platform Demo</option>
+              <option value="partnership">Strategic Partnership</option>
+              <option value="panel">Joining a Research Panel</option>
+              <option value="careers">Career Opportunities</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message *</label>
+            <textarea id="message" class="form-textarea" placeholder="Tell us about your research needs, strategic questions, or how we can help..." required></textarea>
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <button type="submit" class="form-submit">Send Message &rarr;</button>
+          </div>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <strong>Thank you for your message.</strong><br>A member of our team will be in touch within one business day.
+        </div>
+      </div>
+
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <h4>General Enquiries</h4>
+          <p><a href="mailto:enquiries@hermeticaiq.com">enquiries@hermeticaiq.com</a></p>
+        </div>
+        <div class="contact-info-card">
+          <h4>Research Commissions</h4>
+          <p>To discuss bespoke or syndicated research needs, contact our client team directly.</p>
+          <p style="margin-top: 0.5rem;"><a href="mailto:research@hermeticaiq.com">research@hermeticaiq.com</a></p>
+        </div>
+        <div class="contact-info-card">
+          <h4>IQPulse Platform</h4>
+          <p>Interested in a demo of our proprietary research platform? Our product team is happy to walk you through it.</p>
+          <p style="margin-top: 0.5rem;"><a href="mailto:iqpulse@hermeticaiq.com">iqpulse@hermeticaiq.com</a></p>
+        </div>
+        <div class="contact-info-card">
+          <h4>Join a Panel</h4>
+          <p>If you're an investment professional and would like to join one of our research panels, we'd love to hear from you.</p>
+          <p style="margin-top: 0.5rem;"><a href="mailto:panels@hermeticaiq.com">panels@hermeticaiq.com</a></p>
+        </div>
+        <div class="contact-info-card">
+          <h4>Media &amp; Press</h4>
+          <p>For press enquiries, data citations, or speaking requests.</p>
+          <p style="margin-top: 0.5rem;"><a href="mailto:press@hermeticaiq.com">press@hermeticaiq.com</a></p>
+        </div>
+        <div class="contact-info-card">
+          <h4>Careers</h4>
+          <p>Interested in joining our team? View open roles or send a speculative application.</p>
+          <p style="margin-top: 0.5rem;"><a href="/pages/careers.html">View open positions &rarr;</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFICES -->
+  <section class="content-section-dark">
+    <div class="section-inner" style="text-align: center;">
+      <div class="section-tag" style="justify-content: center;"><span class="section-tag-line"></span>Our Offices</div>
+      <h2 class="section-title section-title-white">Global presence,<br>local expertise</h2>
+      <div class="offices-grid" style="margin-top: 3rem;">
+        <div class="office-card"><h5>Amsterdam</h5><p>Global Headquarters<br><span style="color:rgba(255,255,255,0.3); font-size:0.7rem;">HermeticaIQ B.V.</span></p></div>
+        <div class="office-card"><h5>London</h5><p>EMEA Research Hub<br><span style="color:rgba(255,255,255,0.3); font-size:0.7rem;">HermeticaIQ Ltd</span></p></div>
+        <div class="office-card"><h5>New York</h5><p>Americas<br><span style="color:rgba(255,255,255,0.3); font-size:0.7rem;">HermeticaIQ Inc.</span></p></div>
+        <div class="office-card"><h5>Singapore</h5><p>APAC Hub<br><span style="color:rgba(255,255,255,0.3); font-size:0.7rem;">HermeticaIQ Pte. Ltd.</span></p></div>
+        <div class="office-card"><h5>Sydney</h5><p>ANZ Research<br><span style="color:rgba(255,255,255,0.3); font-size:0.7rem;">HermeticaIQ Pty. Ltd.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="/" class="nav-logo" style="margin-bottom:0.5rem"><div class="nav-logo-icon"><svg viewBox="0 0 40 40" fill="none"><path d="M20 4L36 14V30L20 40L4 30V14L20 4Z" fill="none" stroke="#c8a24e" stroke-width="1.5"/><path d="M20 10L30 16V28L20 34L10 28V16L20 10Z" fill="rgba(200,162,78,0.15)" stroke="#c8a24e" stroke-width="1"/></svg></div><div class="nav-logo-text">Hermetica<span>IQ</span></div></a><p>Independent global financial research. Proprietary panels. Powered by IQPulse.</p></div>
+        <div class="footer-col"><h5>Research</h5><ul><li><a href="/#panels">Individual Investor Panel</a></li><li><a href="/#panels">Intermediary Panel</a></li><li><a href="/#panels">Institutional Panel</a></li><li><a href="/pages/services.html">Services</a></li></ul></div>
+        <div class="footer-col"><h5>IQPulse</h5><ul><li><a href="/pages/iqpulse.html">Platform</a></li><li><a href="/pages/iqpulse.html">Dashboards</a></li><li><a href="/pages/iqpulse.html">API</a></li></ul></div>
+        <div class="footer-col"><h5>Company</h5><ul><li><a href="/pages/about.html">About</a></li><li><a href="/pages/careers.html">Careers</a></li><li><a href="/pages/insights.html">Insights</a></li><li><a href="/pages/privacy.html">Privacy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 HermeticaIQ Ltd. All rights reserved.</p><div class="footer-locations"><span>London</span><span>Amsterdam</span><span>New York</span><span>Singapore</span><span>Sydney</span></div></div>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = document.getElementById('contactForm');
+      const success = document.getElementById('formSuccess');
+      form.style.display = 'none';
+      success.classList.add('show');
+      window.scrollTo({ top: success.offsetTop - 200, behavior: 'smooth' });
+      return false;
+    }
+  </script>
+</body>
+</html>

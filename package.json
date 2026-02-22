@@ -1,0 +1,10 @@
+{
+  "name": "hermeticaiq-website",
+  "version": "1.0.0",
+  "description": "HermeticaIQ — Global Financial Research & Intelligence",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "preview": "npx serve . -p 3000"
+  }
+}

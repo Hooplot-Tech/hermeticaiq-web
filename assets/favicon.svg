@@ -1,0 +1,5 @@
+<svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 4L36 14V30L20 40L4 30V14L20 4Z" fill="#0a1628" stroke="#c8a24e" stroke-width="1.5"/>
+  <path d="M20 10L30 16V28L20 34L10 28V16L20 10Z" fill="rgba(200,162,78,0.15)" stroke="#c8a24e" stroke-width="1"/>
+  <path d="M20 16L26 20V28L20 32L14 28V20L20 16Z" fill="rgba(200,162,78,0.4)" stroke="#c8a24e" stroke-width="0.5"/>
+</svg>
